@@ -1,0 +1,12 @@
+Windows Registry Editor Version 5.00
+
+[HKEY_CLASSES_ROOT\unconfirmed2016]
+@="URL:Unconfirmed Game Client"
+"URL Protocol"=""
+
+[HKEY_CLASSES_ROOT\unconfirmed2016\shell]
+
+[HKEY_CLASSES_ROOT\unconfirmed2016\shell\open]
+
+[HKEY_CLASSES_ROOT\unconfirmed2016\shell\open\command]
+@="\"C:\\UnconfirmedPlayerBeta\\Join.bat\" %1"  
